@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<body>
+    <!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>香氛蠟燭 — 小清新工作室</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- 預留給額外 JS（例如要加入 Cursor 特效或動態行為） -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">香氛蠟燭 Studio</a>
+      <nav class="nav">
+        <a href="#about">About Me</a>
+        <a href="#products">Products</a>
+        <a href="#service">Service</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="切換選單">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>手作香氛• 溫柔時光</h1>
+          <p>以天然素材與細緻工法，為你製作專屬的居家香氛體驗。</p>
+          <a class="btn" href="#products">探索產品</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <!-- 佔位插圖（可換成實圖） -->
+          <div class="candle-illustration"></div>
+        </div>
+      </div>
+    </section>
+
+```
+<!-- About Me -->
+<section id="about" class="section about">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>嗨，我是小清新工作室的創辦人，熱愛天然香料與慢製作。每一顆蠟燭都以植物蠟為基底，搭配手工調香與心意包裝，適合療癒日常或作為紀念禮物。</p>
+        <ul class="features">
+          <li>天然植物蠟（大豆/蜂蠟選項）</li>
+          <li>手工小批量製作</li>
+          <li>可訂製香味與包裝</li>
+        </ul>
+      </div>
+      <div class="about-image" role="img" aria-label="工作室照片（示意）"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="section products">
+  <div class="container">
+    <h2 class="section-title">Products</h2>
+    <p class="lead">嚴選系列 — 輕柔香調、長時燃燒。</p>
+
+    <div class="product-grid">
+      <!-- 範例商品卡，可依實際內容重複或由後端渲染 -->
+      <article class="product-card">
+        <div class="product-thumb" style="background-image: url('');" aria-hidden="true"></div>
+        <h3 class="product-name">玫瑰晨露</h3>
+        <p class="product-desc">淡雅玫瑰搭配白茉莉，適合靜心時刻。大約燃燒時間：40小時。</p>
+        <div class="product-meta">
+          <span class="price">NT$ 680</span>
+          <a class="btn small" href="#contact">訂購</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-thumb" style="background-image: url('');" aria-hidden="true"></div>
+        <h3 class="product-name">柑橘午後</h3>
+        <p class="product-desc">清新柑橘調，中性香氣，適合客廳或廚房。</p>
+        <div class="product-meta">
+          <span class="price">NT$ 620</span>
+          <a class="btn small" href="#contact">訂購</a>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-thumb" style="background-image: url('');" aria-hidden="true"></div>
+        <h3 class="product-name">森林冥想</h3>
+        <p class="product-desc">雪松與檀香的木質香，營造沉穩氣氛。</p>
+        <div class="product-meta">
+          <span class="price">NT$ 720</span>
+          <a class="btn small" href="#contact">訂購</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Service -->
+<section id="service" class="section service">
+  <div class="container">
+    <h2 class="section-title">Service</h2>
+    <div class="service-list">
+      <div class="service-item">
+        <h3>客製香味調配</h3>
+        <p>根據需求調配專屬香味（企業禮、婚禮小物或個人款）。</p>
+      </div>
+      <div class="service-item">
+        <h3>品牌禮贈品</h3>
+        <p>提供小批量品牌化包裝與貼紙/標籤印刷服務。</p>
+      </div>
+      <div class="service-item">
+        <h3>工作坊體驗</h3>
+        <p>開放預約手作工作坊，一起做蠟燭、學基礎調香技巧。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-grid">
+      <form class="contact-form" action="#" method="post" novalidate>
+        <label>
+          姓名
+          <input type="text" name="name" required placeholder="你的名字" />
+        </label>
+        <label>
+          電子郵件
+          <input type="email" name="email" required placeholder="email@example.com" />
+        </label>
+        <label>
+          需求/訊息
+          <textarea name="message" rows="6" required placeholder="告訴我們你的需求或問題"></textarea>
+        </label>
+        <div class="form-row">
+          <button class="btn" type="submit">送出</button>
+          <button class="btn ghost" type="reset">重填</button>
+        </div>
+      </form>
+
+      <div class="contact-info">
+        <h3>工作室資訊</h3>
+        <p>Email: hello@candlestudio.example<br>Line: @candlestudio<br>運送／退貨資訊請於信件中說明。</p>
+        <div class="small-note">※ 本網站為示範樣板，連結與圖片為占位，請替換成真實資料。</div>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> 香氛蠟燭 Studio · All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // 簡單互動：自動填入年份、漢堡選單
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const btn = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    btn && btn.addEventListener('click', () => nav.classList.toggle('open'));
+  </script>
+
+</body>
+</html>
+
+</body>
+</html>
